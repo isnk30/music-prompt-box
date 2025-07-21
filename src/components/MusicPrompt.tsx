@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Music2, Drum, X, Speech, ArrowUp, ArrowUpRight } from 'lucide-react';
+import { Drum, X, Speech, ArrowUp, ArrowUpRight, FileAudio2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 interface Tag {
@@ -16,7 +16,7 @@ export default function MusicPrompt() {
     {
       id: '1',
       text: 'beatexample.mp3',
-      icon: <Music2 className="w-4 h-4" />,
+      icon: <FileAudio2 className="w-4 h-4" />,
       color: 'text-[#FFC247]'
     },
     {
