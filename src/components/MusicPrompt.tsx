@@ -102,7 +102,7 @@ export default function MusicPrompt() {
       transition={{ delay: 1, type: 'spring', stiffness: 120, damping: 18 }}
       className="bg-transparent font-mono text-black rounded-full px-3 py-0.5 flex flex-row opacity-100 hover:opacity-30 gap-1 items-center justify-center border-1 border-[#3B3B3B] transition-all duration-200 ease-in-out text-xs"
     >
-      <a href="https://www.isnk.org" target="_blank" rel="noopener noreferrer" className='hover:underline'>Israel Kamuanga</a>
+      <a href="https://www.isnk.org" target="_blank" rel="noopener noreferrer" className='hover:underline'>By Israel Kamuanga</a>
       <ArrowUpRight className="w-4 h-4" />
     </motion.div>
     </div>
