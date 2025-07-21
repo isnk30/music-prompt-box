@@ -54,7 +54,7 @@ export default function MusicPrompt() {
                   animate={{ x: 0, opacity: 1 }}
                   exit={{ x: 20, opacity: 0 }}
                   transition={{ type: 'spring', stiffness: 500, damping: 40 }}
-                  className="absolute right-1 top-1/2 -translate-y-1/2 hover:opacity-70 transition-opacity bg-[#3B3B3B] rounded-full p-1 cursor-pointer"
+                  className="absolute right-1 top-1/2 -translate-y-1/2 hover:opacity-70 transition-opacity bg-[#3B3B3B] hover:bg-[#4E4E4E] rounded-full p-1 cursor-pointer"
                   style={{ display: 'flex' }}
                 >
                   <X className="w-3 h-3" />
