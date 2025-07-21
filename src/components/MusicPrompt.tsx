@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Music2, Drum, X, Speech, ArrowUp } from 'lucide-react';
+import { Music2, Drum, X, Speech, ArrowUp, ArrowUpRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 interface Tag {
@@ -29,10 +29,11 @@ export default function MusicPrompt() {
   const [hoveredChip, setHoveredChip] = useState<string | null>(null);
 
   return (
+    <div className='flex flex-col gap-4 items-center'>
     <motion.div
       initial={{ y: 40, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ type: 'spring', stiffness: 120, damping: 18 }}
+      transition={{ delay: 0.5, type: 'spring', stiffness: 120, damping: 18 }}
       className="bg-[#212121] rounded-[44px] p-3 w-152 shadow-lg flex flex-col justify-center"
     >
       {/* Top Section - Tags/Chips */}
@@ -69,7 +70,7 @@ export default function MusicPrompt() {
         {/* Middle Section - Text Input/Prompt */}
         <div className="mb-4 p-2">
           <p className="text-white text-base leading-relaxed">
-            Build a drum pattern that's like{' '}
+            Build a drum pattern that&apos;s like{' '}
             <span className="bg-[#FFBC58]/15 text-[#FFC247] px-2 py-0.5 rounded-full font-medium">
               @beatexample.mp3
             </span>{' '}
@@ -94,5 +95,16 @@ export default function MusicPrompt() {
         </div>
       </div>
     </motion.div>
+    {/* Attribution at the bottom */}
+    <motion.div
+      initial={{ y: 20, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ delay: 1, type: 'spring', stiffness: 120, damping: 18 }}
+      className="bg-transparent font-mono text-black rounded-full px-3 py-0.5 flex flex-row opacity-100 hover:opacity-30 gap-1 items-center justify-center border-1 border-[#3B3B3B] transition-all duration-200 ease-in-out text-xs"
+    >
+      <a href="https://www.isnk.org" target="_blank" rel="noopener noreferrer" className='hover:underline'>Israel Kamuanga</a>
+      <ArrowUpRight className="w-4 h-4" />
+    </motion.div>
+    </div>
   );
 } 
